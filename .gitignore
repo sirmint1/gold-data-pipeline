@@ -18,6 +18,7 @@ logs/
 
 # Local datasets
 /data/
+draft.sql
 
 # Log files
 *.log

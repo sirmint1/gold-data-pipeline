@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv*/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+profiles.yml
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Local datasets
+/data/
+
+# Log files
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+#Secret keys
+*.p8
+

@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_gold_prices
+    description: Standardised daily gold futures prices.
+
+    columns:
+      - name: trading_date
+        description: Date of trading.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: close_price
+        description: Daily closing price.
+        data_tests:
+          - not_null
+
+      - name: trading_volume
+        description: Daily trading volume.
+        data_tests:
+          - not_null

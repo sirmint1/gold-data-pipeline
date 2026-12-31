@@ -357,4 +357,4 @@ Possible improvements include:
 
 ## Author
 
-Tate Maduku
+Tate Maduku.
